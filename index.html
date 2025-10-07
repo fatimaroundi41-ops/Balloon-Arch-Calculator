@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balloon Arch Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎈 Balloon Arch Calculator</h1>
+    <p>Estimate how many balloons you need for your arch!</p>
+
+    <label for="archLength">Arch length (in feet):</label>
+    <input type="number" id="archLength" placeholder="e.g. 10" />
+
+    <label for="balloonSize">Balloon size (in inches):</label>
+    <input type="number" id="balloonSize" placeholder="e.g. 11" />
+
+    <button onclick="calculateBalloons()">Calculate</button>
+
+    <h2 id="result"></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
